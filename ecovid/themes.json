@@ -1,0 +1,35 @@
+{
+ "obsidian-gold": {
+  "dark": true, "bg": "#101318", "fg": "#f3f4f6", "muted": "#9aa3b2", "accent": "#ffcc33",
+  "accentSoft": "rgba(255, 204, 51, 0.16)", "card": "#1b2029",
+  "style": ""
+ },
+ "cream-textbook": {
+  "dark": false, "bg": "#faf6ee", "fg": "#1e293b", "muted": "#64748b", "accent": "#1d4ed8",
+  "accentSoft": "rgba(29, 78, 216, 0.10)", "card": "#ffffff", "border": "#cbd5e1", "accent2": "#c2410c",
+  "font": "\"Noto Serif\", \"Noto Serif CJK SC\", \"DejaVu Serif\", serif",
+  "style": "a warm textbook page: serif headings, white cards with a thin #cbd5e1 border, navy text, the Prussian-blue accent for the first quantity and vermilion #c2410c for the second"
+ },
+ "nordic-pastel": {
+  "dark": false, "bg": "#f8fafc", "fg": "#1e293b", "muted": "#64748b", "accent": "#3730a3",
+  "accentSoft": "rgba(55, 48, 163, 0.10)", "card": "#ffffff", "border": "#cbd5e1", "accent2": "#e11d48",
+  "style": "a crisp white sheet: white cards with a thin #cbd5e1 border, pastel region fills (#a7f3d0, #ddd6fe, #fed7aa), indigo lines and labels, coral #e11d48 for the second structure or the key result"
+ },
+ "forest-chalkboard": {
+  "dark": true, "bg": "#0d261d", "fg": "#ecfdf5", "muted": "#9cb8aa", "accent": "#34d399",
+  "accentSoft": "rgba(52, 211, 153, 0.16)", "card": "#14382b", "accent2": "#f43f5e",
+  "style": "a dark-green chalkboard: emerald curves and highlights, coral #f43f5e for tangents or errors, cyan #38bdf8 and gold #fbbf24 as extra series colors, formulas in monospace boxes"
+ },
+ "royal-blueprint": {
+  "dark": true, "bg": "#0b1d3a", "fg": "#e2e8f0", "muted": "#94a3b8", "accent": "#38bdf8",
+  "accentSoft": "rgba(56, 189, 248, 0.16)", "card": "#132a4e", "accent2": "#34d399",
+  "font": "\"Noto Serif\", \"DejaVu Serif\", serif",
+  "style": "a royal-navy blueprint: serif headings, cyan outlines and labels, emerald #34d399 for correct or matching items and coral #fb7185 for errors"
+ },
+ "plum-spectral": {
+  "dark": true, "bg": "#19102c", "fg": "#f5f3ff", "muted": "#a8a2c0", "accent": "#fee440",
+  "accentSoft": "rgba(254, 228, 64, 0.16)", "card": "#261842", "accent2": "#00f5d4",
+  "font": "\"Noto Serif\", \"DejaVu Serif\", serif",
+  "style": "a deep-plum night sky: serif headings, yellow and teal #00f5d4 accents, and a spectral rainbow gradient (red to violet) for ordered sequences"
+ }
+}

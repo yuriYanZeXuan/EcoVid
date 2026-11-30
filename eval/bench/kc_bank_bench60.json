@@ -1,0 +1,1352 @@
+{
+ "b01": {
+  "topic": "The quadratic formula",
+  "items": [
+   {
+    "id": "k1",
+    "statement": "A quadratic equation is a polynomial equation of degree 2, written in standard form as ax² + bx + c = 0.",
+    "level": "remember",
+    "question": "What is the standard form of a quadratic equation?",
+    "options": {
+     "A": "ax² + bx + c = 0",
+     "B": "ax³ + bx² + cx + d = 0",
+     "C": "ax + b = 0",
+     "D": "a/x² + b/x + c = 0"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k2",
+    "statement": "In the standard form ax² + bx + c = 0, a, b, and c are real-number coefficients with a ≠ 0.",
+    "level": "remember",
+    "question": "In ax² + bx + c = 0, what restriction applies to coefficient a?",
+    "options": {
+     "A": "a must be an integer",
+     "B": "a cannot be zero",
+     "C": "a must be positive",
+     "D": "a must equal 1"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k3",
+    "statement": "The quadratic formula x = (-b ± √(b² - 4ac)) / (2a) gives the solutions for any quadratic equation.",
+    "level": "remember",
+    "question": "Which expression correctly represents the quadratic formula?",
+    "options": {
+     "A": "x = (-b ± √(b² + 4ac)) / (2a)",
+     "B": "x = (-b ± √(b² - 4ac)) / a",
+     "C": "x = (b ± √(b² - 4ac)) / (2a)",
+     "D": "x = (-b ± √(b² - 4ac)) / (2a)"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k4",
+    "statement": "The discriminant is the expression b² - 4ac found under the square root in the quadratic formula.",
+    "level": "remember",
+    "question": "What is the discriminant in the quadratic formula?",
+    "options": {
+     "A": "b² - 4ac",
+     "B": "√(b² - 4ac)",
+     "C": "-b",
+     "D": "2a"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k5",
+    "statement": "The ± symbol indicates that evaluating the formula once with addition and once with subtraction yields up to two solutions.",
+    "level": "understand",
+    "question": "Why does the quadratic formula include a ± symbol?",
+    "options": {
+     "A": "To represent imaginary numbers only",
+     "B": "To produce up to two distinct solutions",
+     "C": "To indicate division by zero",
+     "D": "To show the answer is always negative"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k6",
+    "statement": "If the discriminant is positive, there are two distinct real roots; if zero, one repeated real root; if negative, no real roots.",
+    "level": "understand",
+    "question": "What does a negative discriminant tell you about the roots?",
+    "options": {
+     "A": "One repeated real root",
+     "B": "Two distinct real roots",
+     "C": "Infinitely many real roots",
+     "D": "No real roots"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k7",
+    "statement": "The quadratic formula works for every quadratic equation, even when factoring is difficult or impossible over integers.",
+    "level": "understand",
+    "question": "What advantage does the quadratic formula have over factoring?",
+    "options": {
+     "A": "It only works for perfect squares",
+     "B": "It eliminates the need for arithmetic",
+     "C": "It always produces integer answers",
+     "D": "It solves any quadratic equation universally"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k8",
+    "statement": "Dividing by 2a normalizes the result because the derivation via completing the square produces a denominator of 2a.",
+    "level": "understand",
+    "question": "Why does the quadratic formula divide by 2a rather than just a?",
+    "options": {
+     "A": "Because a is always 2",
+     "B": "To make the numerator simpler",
+     "C": "Because completing the square introduces a factor of 2",
+     "D": "To cancel out the constant c"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k9",
+    "statement": "To apply the formula, identify a, b, c from the given equation, substitute them into the formula, and simplify.",
+    "level": "apply",
+    "question": "For 3x² + 5x - 2 = 0, which values are substituted into the quadratic formula?",
+    "options": {
+     "A": "a=3, b=5, c=2",
+     "B": "a=3, b=-5, c=-2",
+     "C": "a=5, b=3, c=-2",
+     "D": "a=3, b=5, c=-2"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k10",
+    "statement": "Applying the formula involves computing the discriminant first, then the square root, then combining terms over 2a.",
+    "level": "apply",
+    "question": "Using the quadratic formula on x² - 4x + 4 = 0, what is the discriminant?",
+    "options": {
+     "A": "8",
+     "B": "4",
+     "C": "0",
+     "D": "-16"
+    },
+    "answer": "C"
+   }
+  ]
+ },
+ "b02": {
+  "topic": "Balancing a chemical equation",
+  "items": [
+   {
+    "id": "k1",
+    "statement": "A chemical equation uses formulas and symbols to represent a chemical reaction, with reactants on the left and products on the right.",
+    "level": "remember",
+    "question": "In a chemical equation, what are the substances written on the left side of the arrow called?",
+    "options": {
+     "A": "Catalysts",
+     "B": "Coefficients",
+     "C": "Products",
+     "D": "Reactants"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k2",
+    "statement": "The law of conservation of mass states that atoms are neither created nor destroyed during a chemical reaction.",
+    "level": "understand",
+    "question": "Why must the number of each type of atom be identical on both sides of a balanced equation?",
+    "options": {
+     "A": "Mass increases during reactions",
+     "B": "Molecules always split equally",
+     "C": "Atoms are conserved in reactions",
+     "D": "Reactions only occur in pairs"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k3",
+    "statement": "A coefficient is a whole number placed before a chemical formula to indicate how many units of that substance participate.",
+    "level": "remember",
+    "question": "What does a coefficient placed before a chemical formula in an equation represent?",
+    "options": {
+     "A": "The temperature required for reaction",
+     "B": "The number of molecules or moles",
+     "C": "The atomic mass of the element",
+     "D": "The charge of the ion"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k4",
+    "statement": "A subscript within a chemical formula indicates the number of atoms of a specific element in one molecule of that compound.",
+    "level": "understand",
+    "question": "If you change a subscript while trying to balance an equation, what unintended effect occurs?",
+    "options": {
+     "A": "It has no effect on balancing",
+     "B": "It creates a new coefficient",
+     "C": "It changes the identity of the substance",
+     "D": "It balances the equation faster"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k5",
+    "statement": "To count atoms of an element in a term, multiply its subscript in the formula by the coefficient placed before the formula.",
+    "level": "understand",
+    "question": "How many oxygen atoms total are represented by the expression 3H₂O?",
+    "options": {
+     "A": "6",
+     "B": "2",
+     "C": "1",
+     "D": "3"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k6",
+    "statement": "Balancing is typically done by adjusting coefficients one element at a time, often leaving elements that appear in multiple compounds for last.",
+    "level": "understand",
+    "question": "Why is it generally recommended to balance elements appearing in only one compound on each side first?",
+    "options": {
+     "A": "They require fractional coefficients",
+     "B": "They have the highest atomic mass",
+     "C": "Changing their coefficients affects fewer other counts",
+     "D": "They are always metals"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k7",
+    "statement": "A balanced chemical equation must have equal numbers of each type of atom on both the reactant and product sides.",
+    "level": "remember",
+    "question": "Which condition defines a correctly balanced chemical equation?",
+    "options": {
+     "A": "Equal count of each atom type on both sides",
+     "B": "Equal total mass on both sides only",
+     "C": "Same number of molecules on both sides",
+     "D": "All coefficients must equal one"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k8",
+    "statement": "Standard practice requires reducing all coefficients to the smallest possible whole-number ratio after balancing is complete.",
+    "level": "remember",
+    "question": "After balancing an equation, what should you do if all coefficients share a common factor greater than one?",
+    "options": {
+     "A": "Add one to each coefficient",
+     "B": "Divide all coefficients by that common factor",
+     "C": "Leave them as calculated",
+     "D": "Multiply them by two"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k9",
+    "statement": "The skill of counting atoms and placing coefficients can be applied to balance simple previously unseen equations.",
+    "level": "apply",
+    "question": "What coefficient is needed before O₂ to balance: CH₄ + _O₂ → CO₂ + 2H₂O?",
+    "options": {
+     "A": "2",
+     "B": "3",
+     "C": "4",
+     "D": "1"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k10",
+    "statement": "The inspection method applies systematic trial and adjustment of coefficients to satisfy conservation of mass for any given reaction.",
+    "level": "apply",
+    "question": "Which set of coefficients correctly balances: _N₂ + _H₂ → _NH₃?",
+    "options": {
+     "A": "2, 3, 1",
+     "B": "1, 3, 2",
+     "C": "1, 2, 3",
+     "D": "2, 2, 2"
+    },
+    "answer": "B"
+   }
+  ]
+ },
+ "b05": {
+  "topic": "Adding fractions",
+  "items": [
+   {
+    "id": "k1",
+    "statement": "A fraction represents a part of a whole, written as a numerator over a denominator.",
+    "level": "remember",
+    "question": "In the fraction 3/5, what is the numerator?",
+    "options": {
+     "A": "3",
+     "B": "15",
+     "C": "8",
+     "D": "5"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k2",
+    "statement": "Fractions can only be added directly when they share the same denominator.",
+    "level": "understand",
+    "question": "Why must fractions have the same denominator before adding them?",
+    "options": {
+     "A": "To make numerators equal",
+     "B": "To remove negative signs",
+     "C": "To simplify multiplication",
+     "D": "To ensure parts are the same size"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k3",
+    "statement": "When denominators are the same, add the numerators and keep the denominator unchanged.",
+    "level": "remember",
+    "question": "What is the rule for adding fractions with identical denominators?",
+    "options": {
+     "A": "Add numerators, keep denominator",
+     "B": "Multiply numerators, add denominators",
+     "C": "Add both numerators and denominators",
+     "D": "Keep numerators, add denominators"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k4",
+    "statement": "Adding numerators counts total parts while keeping the denominator preserves the part size.",
+    "level": "understand",
+    "question": "When adding 2/7 + 3/7, why does the denominator stay 7?",
+    "options": {
+     "A": "It represents the size of each part",
+     "B": "Seven is a prime number",
+     "C": "The numerators cancel it out",
+     "D": "Denominators never change in math"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k5",
+    "statement": "The least common denominator (LCD) is the smallest shared multiple of two denominators.",
+    "level": "remember",
+    "question": "What does LCD stand for in fraction addition?",
+    "options": {
+     "A": "Least Common Denominator",
+     "B": "Linear Combined Denominator",
+     "C": "Lowest Common Divisor",
+     "D": "Largest Common Difference"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k6",
+    "statement": "Multiplying numerator and denominator by the same number creates an equivalent fraction without changing its value.",
+    "level": "understand",
+    "question": "Why does multiplying a fraction's top and bottom by the same number not change its value?",
+    "options": {
+     "A": "It squares the original fraction",
+     "B": "It multiplies the fraction by one",
+     "C": "It divides by the denominator",
+     "D": "It adds zero to the fraction"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k7",
+    "statement": "To add fractions with different denominators, convert each to an equivalent fraction using the LCD.",
+    "level": "apply",
+    "question": "What is the first step to add 1/4 + 1/6?",
+    "options": {
+     "A": "Multiply the fractions together",
+     "B": "Divide both by two",
+     "C": "Add numerators directly",
+     "D": "Find the least common denominator"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k8",
+    "statement": "After finding the LCD, rewrite each fraction so its denominator matches the LCD.",
+    "level": "understand",
+    "question": "To add 1/3 + 1/4 using LCD 12, what does 1/3 become?",
+    "options": {
+     "A": "3/12",
+     "B": "12/3",
+     "C": "4/12",
+     "D": "1/12"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k9",
+    "statement": "Once fractions share a common denominator, sum the new numerators over that common denominator.",
+    "level": "apply",
+    "question": "What is 1/3 + 1/4 after converting to a common denominator?",
+    "options": {
+     "A": "2/7",
+     "B": "5/12",
+     "C": "7/12",
+     "D": "2/12"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k10",
+    "statement": "The resulting fraction should be simplified by dividing numerator and denominator by their greatest common factor.",
+    "level": "remember",
+    "question": "After adding fractions, what should you do if the result is 4/8?",
+    "options": {
+     "A": "Convert it to 8/4",
+     "B": "Leave it as 4/8",
+     "C": "Add the numbers to get 12",
+     "D": "Simplify it to 1/2"
+    },
+    "answer": "D"
+   }
+  ]
+ },
+ "b13": {
+  "topic": "Evaluating postfix with a stack",
+  "items": [
+   {
+    "id": "k1",
+    "statement": "Postfix notation places operators after their operands, eliminating the need for parentheses to specify evaluation order.",
+    "level": "remember",
+    "question": "In postfix notation, where is the operator placed relative to its operands?",
+    "options": {
+     "A": "It depends on precedence",
+     "B": "After both operands",
+     "C": "Between the operands",
+     "D": "Before both operands"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k2",
+    "statement": "A stack is a last-in, first-out (LIFO) data structure supporting push and pop operations.",
+    "level": "remember",
+    "question": "Which data structure property makes stacks suitable for evaluating postfix expressions?",
+    "options": {
+     "A": "First-in, first-out",
+     "B": "Last-in, first-out",
+     "C": "Random access",
+     "D": "Sorted order"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k3",
+    "statement": "When reading a postfix expression left to right, encountering an operand means pushing it onto the stack.",
+    "level": "understand",
+    "question": "Why are operands pushed onto the stack during postfix evaluation?",
+    "options": {
+     "A": "To reverse their order",
+     "B": "To store them until an operator needs them",
+     "C": "To sort them numerically",
+     "D": "To convert them to operators"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k4",
+    "statement": "When reading a postfix expression left to right, encountering an operator means popping two operands from the stack.",
+    "level": "remember",
+    "question": "How many operands does a standard binary operator pop from the stack during postfix evaluation?",
+    "options": {
+     "A": "Zero",
+     "B": "Three",
+     "C": "One",
+     "D": "Two"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k5",
+    "statement": "For non-commutative operators like subtraction or division, the first popped value is the right operand and the second popped is the left operand.",
+    "level": "understand",
+    "question": "When evaluating 'a b -' using a stack, which popped value is subtracted from the other?",
+    "options": {
+     "A": "Order does not matter",
+     "B": "Second popped minus first popped",
+     "C": "First popped minus second popped",
+     "D": "Both are added"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k6",
+    "statement": "After applying the operator to the two popped operands, the computed result is pushed back onto the stack.",
+    "level": "understand",
+    "question": "Why is the result of an operation pushed back onto the stack?",
+    "options": {
+     "A": "To display it immediately",
+     "B": "To clear the stack memory",
+     "C": "To restart the evaluation",
+     "D": "So it can serve as an operand for later operators"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k7",
+    "statement": "After processing all tokens in a valid postfix expression, exactly one value remains on the stack: the final answer.",
+    "level": "remember",
+    "question": "After fully evaluating a valid postfix expression, how many values remain on the stack?",
+    "options": {
+     "A": "Zero",
+     "B": "Two",
+     "C": "It varies by expression",
+     "D": "Exactly one"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k8",
+    "statement": "Postfix evaluation processes tokens strictly left to right without needing any look-ahead or precedence rules.",
+    "level": "understand",
+    "question": "Why does postfix evaluation not require operator precedence rules?",
+    "options": {
+     "A": "Operator position already encodes evaluation order",
+     "B": "Operators are ignored",
+     "C": "All operators have equal precedence",
+     "D": "Stacks handle precedence automatically"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k9",
+    "statement": "Applying the algorithm to evaluate '5 3 + 2 *': push 5, push 3, pop both and add to get 8, push 8, push 2, pop both and multiply to get 16.",
+    "level": "apply",
+    "question": "What is the result of evaluating the postfix expression '5 3 + 2 *'?",
+    "options": {
+     "A": "13",
+     "B": "10",
+     "C": "16",
+     "D": "30"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k10",
+    "statement": "Applying the algorithm to evaluate '8 2 / 3 -': push 8, push 2, pop and divide (8/2=4), push 4, push 3, pop and subtract (4-3=1).",
+    "level": "apply",
+    "question": "What is the result of evaluating the postfix expression '8 2 / 3 -'?",
+    "options": {
+     "A": "-1",
+     "B": "1",
+     "C": "7",
+     "D": "13"
+    },
+    "answer": "B"
+   }
+  ]
+ },
+ "b21": {
+  "topic": "How a refrigerator keeps food cold",
+  "items": [
+   {
+    "id": "k1",
+    "statement": "Heat naturally flows from warmer objects to cooler objects, never the reverse without external work.",
+    "level": "remember",
+    "question": "In nature, which way does heat flow between objects in contact?",
+    "options": {
+     "A": "From warmer to cooler",
+     "B": "From cooler to warmer",
+     "C": "It does not flow",
+     "D": "Equally in both directions"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k2",
+    "statement": "A refrigerator uses external work (energy input) to force heat to flow from a cold interior to a warmer room, opposite to natural direction.",
+    "level": "understand",
+    "question": "Why must a refrigerator consume electrical energy to operate?",
+    "options": {
+     "A": "To power the interior light only",
+     "B": "To push heat against its natural flow direction",
+     "C": "To create cold air directly",
+     "D": "To convert electricity into ice"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k3",
+    "statement": "The refrigerant is a working fluid that circulates through the system, repeatedly changing phase to absorb and release heat.",
+    "level": "remember",
+    "question": "What is the primary role of the refrigerant in a cooling system?",
+    "options": {
+     "A": "Generating electricity for the motor",
+     "B": "Insulating the fridge walls",
+     "C": "Filtering bacteria from food",
+     "D": "Circulating to absorb and release heat"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k4",
+    "statement": "When a liquid refrigerant evaporates into a gas inside the fridge, it absorbs thermal energy from the surroundings, cooling them.",
+    "level": "understand",
+    "question": "How does the evaporation of liquid refrigerant cool the interior of a refrigerator?",
+    "options": {
+     "A": "It chemically destroys thermal energy",
+     "B": "It releases cold molecules",
+     "C": "It absorbs heat to change phase to gas",
+     "D": "It blocks heat from entering"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k5",
+    "statement": "The compressor does mechanical work on the low-pressure refrigerant gas, increasing both its pressure and temperature significantly.",
+    "level": "remember",
+    "question": "What happens to the refrigerant when it passes through the compressor?",
+    "options": {
+     "A": "Its pressure and temperature decrease",
+     "B": "It changes from gas to liquid",
+     "C": "Its pressure and temperature increase",
+     "D": "It absorbs heat from the room"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k6",
+    "statement": "The hot, high-pressure refrigerant gas can release heat to the room because it has been compressed to a temperature higher than the room air.",
+    "level": "understand",
+    "question": "Why can the refrigerant release heat to the room at the condenser coils?",
+    "options": {
+     "A": "Because it is a solid metal",
+     "B": "Because it is colder than the room",
+     "C": "Because compression made it hotter than the room",
+     "D": "Because fans blow cold air on it"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k7",
+    "statement": "At the condenser coils outside the fridge, the high-pressure refrigerant gas releases heat to the room and condenses back into a liquid.",
+    "level": "remember",
+    "question": "What phase change occurs in the refrigerant at the condenser coils?",
+    "options": {
+     "A": "Liquid to gas",
+     "B": "Solid to liquid",
+     "C": "Liquid to solid",
+     "D": "Gas to liquid"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k8",
+    "statement": "The expansion valve creates a sudden pressure drop, causing the liquid refrigerant's boiling point to fall and its temperature to decrease rapidly.",
+    "level": "understand",
+    "question": "What effect does the expansion valve have on the liquid refrigerant?",
+    "options": {
+     "A": "Converts it entirely to gas",
+     "B": "Increases its pressure and temperature",
+     "C": "Adds electrical charge to it",
+     "D": "Decreases its pressure and temperature"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k9",
+    "statement": "If the rate of heat leaking into the fridge increases, the compressor must run more often to maintain the same internal temperature.",
+    "level": "apply",
+    "question": "If you leave the refrigerator door open slightly, what will the compressor do?",
+    "options": {
+     "A": "Run more frequently or continuously",
+     "B": "Shut off completely",
+     "C": "Cool the room faster",
+     "D": "Reverse its rotation"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k10",
+    "statement": "A refrigerator cannot cool a sealed room by leaving its door open; the heat rejected at the condenser plus compressor work exceeds the heat absorbed inside.",
+    "level": "apply",
+    "question": "If a refrigerator runs with its door open in a perfectly insulated room, what happens to the room's overall temperature?",
+    "options": {
+     "A": "It increases",
+     "B": "It fluctuates randomly",
+     "C": "It stays exactly the same",
+     "D": "It decreases"
+    },
+    "answer": "A"
+   }
+  ]
+ },
+ "b26": {
+  "topic": "How a parcel gets to your door",
+  "items": [
+   {
+    "id": "k1",
+    "statement": "When a customer places an online order, the request is sent to an order management system that initiates fulfillment.",
+    "level": "remember",
+    "question": "What system typically receives an online order first to begin the shipping process?",
+    "options": {
+     "A": "Order management system",
+     "B": "Delivery truck GPS",
+     "C": "Local post office",
+     "D": "Customer's email server"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k2",
+    "statement": "In warehouse picking, algorithms group nearby items together so workers travel shorter distances through aisles.",
+    "level": "understand",
+    "question": "Why do warehouse systems batch orders or optimize pick paths for workers?",
+    "options": {
+     "A": "To use larger boxes",
+     "B": "To delay shipment processing",
+     "C": "To increase product prices",
+     "D": "To reduce worker walking distance"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k3",
+    "statement": "Automated sorting machines use barcode scanners and sensors to read labels and route packages to correct chutes.",
+    "level": "remember",
+    "question": "How do automated sortation systems primarily identify where each package needs to go?",
+    "options": {
+     "A": "By opening packages to inspect contents",
+     "B": "By scanning barcodes or reading labels",
+     "C": "By asking drivers to check addresses",
+     "D": "By weighing every box manually"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k4",
+    "statement": "Carrier networks use hub-and-spoke models, sending parcels to central hubs rather than directly between all locations.",
+    "level": "understand",
+    "question": "Why do carriers route packages through central sorting hubs instead of shipping them point-to-point?",
+    "options": {
+     "A": "To increase handling damage risk",
+     "B": "To make delivery intentionally slower",
+     "C": "To consolidate volume and improve efficiency",
+     "D": "To avoid using any technology"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k5",
+    "statement": "Linehaul transportation refers to the long-distance movement of freight between major sorting facilities or distribution hubs.",
+    "level": "remember",
+    "question": "What does linehaul transportation refer to in parcel logistics?",
+    "options": {
+     "A": "Moving goods inside a warehouse",
+     "B": "Long-distance transport between hubs",
+     "C": "Final delivery to the doorstep",
+     "D": "Returning undelivered packages"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k6",
+    "statement": "Carriers select transport modes like air or ground based on balancing service speed promises against shipping costs.",
+    "level": "understand",
+    "question": "Why might a carrier choose ground transport over air for a specific parcel?",
+    "options": {
+     "A": "Ground transport requires no sorting",
+     "B": "Ground is always faster",
+     "C": "The cost savings outweigh the extra time",
+     "D": "Airplanes cannot carry cardboard boxes"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k7",
+    "statement": "The last mile is the final delivery leg from a local distribution center to the recipient's address.",
+    "level": "remember",
+    "question": "What does the term last mile describe in package delivery?",
+    "options": {
+     "A": "The longest part of the journey",
+     "B": "The final leg to the recipient's address",
+     "C": "The distance inside the warehouse",
+     "D": "Transport between two national hubs"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k8",
+    "statement": "Last-mile delivery is disproportionately expensive because it involves many individual stops with small drop sizes.",
+    "level": "understand",
+    "question": "Why is the last mile often the most expensive segment per package?",
+    "options": {
+     "A": "It involves many stops with low drop density",
+     "B": "It uses the largest aircraft",
+     "C": "Warehouses charge premium fees",
+     "D": "Packages are heaviest at this stage"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k9",
+    "statement": "Route optimization software considers constraints like traffic, delivery windows, and vehicle capacity to plan efficient driver paths.",
+    "level": "apply",
+    "question": "A driver has 50 deliveries and one requires a signature by noon. How should routing software handle this?",
+    "options": {
+     "A": "Deliver it last regardless of time",
+     "B": "Schedule the noon delivery early in the route",
+     "C": "Ignore the time constraint completely",
+     "D": "Cancel the time-sensitive delivery"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k10",
+    "statement": "If a delivery attempt fails, carriers follow business rules such as leaving at a safe spot, retrying, or holding at a depot.",
+    "level": "apply",
+    "question": "A courier arrives but the recipient is absent and no safe place exists. What is the standard next step?",
+    "options": {
+     "A": "Keep the parcel permanently",
+     "B": "Open the parcel to find contact info",
+     "C": "Leave the parcel in the street",
+     "D": "Take it back for redelivery or hold at depot"
+    },
+    "answer": "D"
+   }
+  ]
+ },
+ "b33": {
+  "topic": "How far is a light-year",
+  "items": [
+   {
+    "id": "k1",
+    "statement": "A light-year is a unit of distance, not time.",
+    "level": "remember",
+    "question": "What does a light-year measure?",
+    "options": {
+     "A": "Time",
+     "B": "Speed",
+     "C": "Distance",
+     "D": "Brightness"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k2",
+    "statement": "Light travels at approximately 300,000 kilometers per second in a vacuum.",
+    "level": "remember",
+    "question": "Approximately how fast does light travel in a vacuum?",
+    "options": {
+     "A": "300,000 km/s",
+     "B": "150,000 km/s",
+     "C": "3,000,000 km/s",
+     "D": "30,000 km/s"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k3",
+    "statement": "One light-year equals the distance light travels in one Earth year.",
+    "level": "understand",
+    "question": "Which best defines one light-year?",
+    "options": {
+     "A": "Distance light travels in one year",
+     "B": "Distance from Earth to the Sun",
+     "C": "Time for light to cross a galaxy",
+     "D": "Speed of light multiplied by itself"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k4",
+    "statement": "One light-year is roughly 9.46 trillion kilometers.",
+    "level": "remember",
+    "question": "Approximately how many kilometers are in one light-year?",
+    "options": {
+     "A": "150 million",
+     "B": "9.46 billion",
+     "C": "9.46 trillion",
+     "D": "300,000"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k5",
+    "statement": "Astronomers use light-years because standard units like kilometers produce impractically large numbers for cosmic distances.",
+    "level": "understand",
+    "question": "Why do astronomers prefer light-years over kilometers?",
+    "options": {
+     "A": "Light-years measure time better",
+     "B": "Kilometers only work on Earth",
+     "C": "Kilometers cannot measure space",
+     "D": "Cosmic distances make kilometer values impractically huge"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k6",
+    "statement": "If a star is 10 light-years away, its light takes 10 years to reach us, so we see it as it was 10 years ago.",
+    "level": "understand",
+    "question": "A star is 4 light-years away. What does this mean about the light we see?",
+    "options": {
+     "A": "It left the star 4 years ago",
+     "B": "It travels 4 times faster than normal",
+     "C": "It is 4 times brighter",
+     "D": "It left the star 4 seconds ago"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k7",
+    "statement": "The nearest star system to Earth, Alpha Centauri, is about 4.24 light-years away.",
+    "level": "remember",
+    "question": "Roughly how far away is the nearest star system beyond our Sun?",
+    "options": {
+     "A": "0.001 light-years",
+     "B": "1 light-year",
+     "C": "4.24 light-years",
+     "D": "100 light-years"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k8",
+    "statement": "Because distance equals speed multiplied by time, objects farther away in light-years have proportionally longer light travel times.",
+    "level": "understand",
+    "question": "Star X is twice as far away as Star Y in light-years. How does their light travel time compare?",
+    "options": {
+     "A": "Both take the same time",
+     "B": "Star X's light takes half as long",
+     "C": "Star X's light takes twice as long",
+     "D": "Star X's light takes four times as long"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k9",
+    "statement": "To find how far light travels in a fraction of a year, multiply one light-year by that fraction.",
+    "level": "apply",
+    "question": "How far does light travel in six months?",
+    "options": {
+     "A": "1 light-year",
+     "B": "0.5 light-years",
+     "C": "0.06 light-years",
+     "D": "6 light-years"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k10",
+    "statement": "To convert a distance in light-years to approximate kilometers, multiply the number of light-years by 9.46 trillion.",
+    "level": "apply",
+    "question": "A planet is 3 light-years away. Approximately how many kilometers is that?",
+    "options": {
+     "A": "About 9.46 trillion km",
+     "B": "About 3 trillion km",
+     "C": "About 28.4 trillion km",
+     "D": "About 300,000 km"
+    },
+    "answer": "C"
+   }
+  ]
+ },
+ "b38": {
+  "topic": "How monsoons form",
+  "items": [
+   {
+    "id": "k1",
+    "statement": "A monsoon is a seasonal reversal of prevailing wind direction, typically accompanied by major changes in precipitation.",
+    "level": "remember",
+    "question": "What best defines a monsoon?",
+    "options": {
+     "A": "A type of tropical cyclone",
+     "B": "A daily sea breeze",
+     "C": "A seasonal reversal of wind direction",
+     "D": "A permanent trade wind pattern"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k2",
+    "statement": "Monsoons are primarily driven by differential heating between large landmasses and adjacent oceans.",
+    "level": "remember",
+    "question": "What primary mechanism drives monsoon circulation?",
+    "options": {
+     "A": "Earth's magnetic field",
+     "B": "Differential heating of land and ocean",
+     "C": "Volcanic eruptions",
+     "D": "Tidal gravitational forces"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k3",
+    "statement": "Land has a lower heat capacity than water, so it heats up and cools down much faster.",
+    "level": "understand",
+    "question": "Why does land temperature change faster than ocean temperature?",
+    "options": {
+     "A": "Ocean reflects all sunlight",
+     "B": "Land has lower heat capacity",
+     "C": "Land is closer to the sun",
+     "D": "Land lacks an atmosphere"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k4",
+    "statement": "In summer, intense heating over land causes air to expand, rise, and create a thermal low-pressure zone.",
+    "level": "understand",
+    "question": "Why does a low-pressure area form over continents during summer?",
+    "options": {
+     "A": "Ocean winds push air away",
+     "B": "Cold air sinks heavily",
+     "C": "Mountains block all airflow",
+     "D": "Intense heating makes air rise"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k5",
+    "statement": "Air flows from high to low pressure, so summer monsoon winds blow from the cooler ocean toward the warmer land.",
+    "level": "understand",
+    "question": "During a summer monsoon, which way do surface winds generally blow?",
+    "options": {
+     "A": "Parallel to coastlines only",
+     "B": "From land to ocean",
+     "C": "Straight downward",
+     "D": "From ocean to land"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k6",
+    "statement": "Moist ocean air forced upward over warm land cools adiabatically, causing water vapor to condense into heavy rainfall.",
+    "level": "understand",
+    "question": "Why do summer monsoons bring heavy rainfall to coastal lands?",
+    "options": {
+     "A": "Rising moist air cools and condenses",
+     "B": "Land evaporates rapidly",
+     "C": "Ocean water floods the coast",
+     "D": "Winds carry desert dust"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k7",
+    "statement": "In winter, land cools faster than the ocean, creating high pressure over land and reversing the monsoon flow offshore.",
+    "level": "apply",
+    "question": "If a continent cools rapidly in winter while the ocean stays warm, what happens?",
+    "options": {
+     "A": "Low pressure forms over land",
+     "B": "Winds stop completely",
+     "C": "Winds reverse, blowing land to ocean",
+     "D": "Rainfall increases dramatically"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k8",
+    "statement": "The Coriolis effect deflects moving air due to Earth's rotation, curving monsoon wind paths rather than straight lines.",
+    "level": "remember",
+    "question": "Which factor curves the path of monsoon winds rather than letting them flow straight?",
+    "options": {
+     "A": "Coriolis effect",
+     "B": "Lunar gravity",
+     "C": "Soil friction",
+     "D": "Magnetic declination"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k9",
+    "statement": "The seasonal north-south migration of the Intertropical Convergence Zone (ITCZ) helps trigger and steer monsoon circulations.",
+    "level": "remember",
+    "question": "What migrating atmospheric feature helps drive monsoon circulation seasonally?",
+    "options": {
+     "A": "Intertropical Convergence Zone",
+     "B": "Polar vortex",
+     "C": "Ozone layer boundary",
+     "D": "Jet stream core"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k10",
+    "statement": "Any planet or region with strong seasonal land-ocean temperature contrasts can theoretically develop monsoon-like circulations.",
+    "level": "apply",
+    "question": "An exoplanet has vast oceans and huge continents with extreme seasons. What would you expect?",
+    "options": {
+     "A": "Constant hurricanes",
+     "B": "No wind at all",
+     "C": "Monsoon-like seasonal wind reversals",
+     "D": "Permanent polar ice caps only"
+    },
+    "answer": "C"
+   }
+  ]
+ },
+ "b50": {
+  "topic": "How to perform CPR",
+  "items": [
+   {
+    "id": "k1",
+    "statement": "Before starting CPR, ensure the scene is safe for both you and the victim.",
+    "level": "remember",
+    "question": "What is the very first step before performing CPR on a collapsed person?",
+    "options": {
+     "A": "Ensure the scene is safe",
+     "B": "Call emergency services",
+     "C": "Start chest compressions",
+     "D": "Check for breathing"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k2",
+    "statement": "CPR stands for Cardiopulmonary Resuscitation, an emergency procedure to maintain circulation and oxygenation.",
+    "level": "remember",
+    "question": "What does CPR stand for?",
+    "options": {
+     "A": "Central Pressure Regulation",
+     "B": "Circulatory Pulmonary Response",
+     "C": "Cardiopulmonary Resuscitation",
+     "D": "Cardiac Pulse Recovery"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k3",
+    "statement": "CPR manually pumps blood to vital organs when the heart has stopped beating effectively.",
+    "level": "understand",
+    "question": "Why are chest compressions performed during CPR?",
+    "options": {
+     "A": "To manually pump blood to vital organs",
+     "B": "To inflate the lungs with air",
+     "C": "To restart the heart's electrical system",
+     "D": "To stimulate brain activity directly"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k4",
+    "statement": "The recommended compression rate for adult CPR is 100 to 120 per minute.",
+    "level": "remember",
+    "question": "What is the recommended chest compression rate for adult CPR?",
+    "options": {
+     "A": "80 to 100 per minute",
+     "B": "60 to 80 per minute",
+     "C": "140 to 160 per minute",
+     "D": "100 to 120 per minute"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k5",
+    "statement": "Compressions should be at least 2 inches deep to generate adequate blood flow.",
+    "level": "understand",
+    "question": "Why must chest compressions be at least 2 inches deep in adults?",
+    "options": {
+     "A": "To crack the ribs for access",
+     "B": "To generate enough pressure for blood flow",
+     "C": "To reach the heart muscle directly",
+     "D": "To stimulate the vagus nerve"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k6",
+    "statement": "Allowing full chest recoil between compressions lets the heart refill with blood.",
+    "level": "understand",
+    "question": "Why is allowing full chest recoil between compressions important?",
+    "options": {
+     "A": "It reduces rescuer fatigue",
+     "B": "It allows the heart to refill with blood",
+     "C": "It maintains airway patency",
+     "D": "It prevents rib fractures"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k7",
+    "statement": "For untrained lay rescuers, hands-only CPR with continuous compressions is recommended over adding rescue breaths.",
+    "level": "understand",
+    "question": "Why is hands-only CPR often recommended for untrained bystanders?",
+    "options": {
+     "A": "Mouth-to-mouth is always dangerous",
+     "B": "Compressions alone provide all necessary oxygen",
+     "C": "Breaths are never needed in cardiac arrest",
+     "D": "It simplifies the process and reduces hesitation to act"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k8",
+    "statement": "When two rescuers are present, they should switch compressors approximately every 2 minutes to prevent fatigue.",
+    "level": "remember",
+    "question": "How often should rescuers switch roles during two-person CPR to avoid fatigue?",
+    "options": {
+     "A": "Only when exhausted",
+     "B": "Every 2 minutes",
+     "C": "Every 30 seconds",
+     "D": "Every 5 minutes"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k9",
+    "statement": "If someone collapses and is unresponsive with no normal breathing, start CPR immediately regardless of age.",
+    "level": "apply",
+    "question": "A 45-year-old collapses, is unresponsive, and not breathing normally. What should you do?",
+    "options": {
+     "A": "Check pulse for five minutes",
+     "B": "Wait for them to wake up",
+     "C": "Give water to drink",
+     "D": "Begin CPR immediately"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k10",
+    "statement": "If an AED becomes available during CPR, turn it on and follow its voice prompts immediately.",
+    "level": "apply",
+    "question": "You are performing CPR when a bystander brings an AED. What should you do next?",
+    "options": {
+     "A": "Turn on the AED and follow its prompts",
+     "B": "Stop CPR and wait for paramedics",
+     "C": "Finish 30 compressions first",
+     "D": "Apply pads without pausing compressions"
+    },
+    "answer": "A"
+   }
+  ]
+ },
+ "b59": {
+  "topic": "Why 400 m start lines are staggered",
+  "items": [
+   {
+    "id": "k1",
+    "statement": "A standard outdoor running track consists of two parallel straight sections and two semicircular curves.",
+    "level": "remember",
+    "question": "What shapes make up a standard 400 m running track?",
+    "options": {
+     "A": "Four equal quarter-circles",
+     "B": "Two straights and two semicircles",
+     "C": "One large circle",
+     "D": "A rectangle with rounded corners"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k2",
+    "statement": "All lanes share the same straight length, but outer lanes have larger radii on the curved sections.",
+    "level": "understand",
+    "question": "Why do outer lanes cover more distance than inner lanes if all start at the same line?",
+    "options": {
+     "A": "Outer lanes have larger curve radii",
+     "B": "Outer lanes have longer straights",
+     "C": "The finish line moves outward",
+     "D": "Runners run slower outside"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k3",
+    "statement": "The circumference of a circle is calculated using the formula C = 2πr, where r is the radius.",
+    "level": "remember",
+    "question": "Which formula gives the total distance around both semicircular curves of one lane?",
+    "options": {
+     "A": "C = 2πr",
+     "B": "C = r/2π",
+     "C": "C = πr²",
+     "D": "C = 2π/r"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k4",
+    "statement": "Because each lane is wider by a fixed amount w, its curve radius increases by exactly w.",
+    "level": "understand",
+    "question": "If each lane is 1.22 m wide, how much larger is the curve radius of lane 2 compared to lane 1?",
+    "options": {
+     "A": "Exactly 0.61 m",
+     "B": "It depends on the straight length",
+     "C": "Exactly 2.44 m",
+     "D": "Exactly 1.22 m"
+    },
+    "answer": "D"
+   },
+   {
+    "id": "k5",
+    "statement": "The extra distance per full lap for an outer lane equals 2πw, where w is the lane width.",
+    "level": "apply",
+    "question": "Lane width is 1 m. How much extra distance does lane 3 add over lane 1 for one full lap?",
+    "options": {
+     "A": "π meters",
+     "B": "3π meters",
+     "C": "4π meters",
+     "D": "2π meters"
+    },
+    "answer": "C"
+   },
+   {
+    "id": "k6",
+    "statement": "In a 400 m race, runners complete one full lap, passing through both curves entirely.",
+    "level": "remember",
+    "question": "How many semicircular curves does a runner pass through in a standard 400 m race?",
+    "options": {
+     "A": "One",
+     "B": "Four",
+     "C": "Two",
+     "D": "Three"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k7",
+    "statement": "Staggered starts shift outer-lane starting positions forward so every runner covers exactly 400 m to the shared finish.",
+    "level": "understand",
+    "question": "What is the primary purpose of staggering start lines in a 400 m race?",
+    "options": {
+     "A": "Equalize total distance for all lanes",
+     "B": "Give outer lanes a head start advantage",
+     "C": "Separate runners to avoid collisions",
+     "D": "Make the race look symmetrical"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k8",
+    "statement": "The stagger difference between adjacent lanes for a full lap equals 2πw, depending only on lane width.",
+    "level": "remember",
+    "question": "For a one-lap race, what determines the stagger distance between adjacent lanes?",
+    "options": {
+     "A": "Only the lane width",
+     "B": "Only the track's total length",
+     "C": "The number of runners",
+     "D": "Both lane width and straight length"
+    },
+    "answer": "A"
+   },
+   {
+    "id": "k9",
+    "statement": "In a 200 m race covering one curve, the stagger between adjacent lanes is half that of a 400 m race.",
+    "level": "apply",
+    "question": "A 400 m stagger between lanes 1 and 2 is 7.66 m. What is the stagger for a 200 m race?",
+    "options": {
+     "A": "1.91 m",
+     "B": "3.83 m",
+     "C": "7.66 m",
+     "D": "15.32 m"
+    },
+    "answer": "B"
+   },
+   {
+    "id": "k10",
+    "statement": "All lanes share the same finish line; only the start lines are moved forward for outer lanes.",
+    "level": "understand",
+    "question": "Why is a common finish line used instead of staggered finish lines?",
+    "options": {
+     "A": "Outer lanes naturally end at different places",
+     "B": "Rules forbid multiple finish lines",
+     "C": "Finish lines cannot be curved",
+     "D": "Easier to judge and compare finishes fairly"
+    },
+    "answer": "D"
+   }
+  ]
+ }
+}

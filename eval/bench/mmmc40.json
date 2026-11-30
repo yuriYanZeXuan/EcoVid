@@ -1,0 +1,286 @@
+{
+ "name": "MMMC-40",
+ "description": "40 held-out university-level mathematics topics from the 3Blue1Brown curriculum, evaluated after freezing harness code and prompts. Each system receives the request `Make a 45-60 second English explainer video about: <title>.` (the `brief` field).",
+ "topics": [
+  {
+   "id": "m01",
+   "lang": "en",
+   "category": "math",
+   "title": "The determinant",
+   "brief": "Make a 45-60 second English explainer video about: The determinant."
+  },
+  {
+   "id": "m02",
+   "lang": "en",
+   "category": "math",
+   "title": "Pure Fourier series",
+   "brief": "Make a 45-60 second English explainer video about: Pure Fourier series."
+  },
+  {
+   "id": "m03",
+   "lang": "en",
+   "category": "math",
+   "title": "Space-filling Hilbert curves",
+   "brief": "Make a 45-60 second English explainer video about: Space-filling Hilbert curves."
+  },
+  {
+   "id": "m04",
+   "lang": "en",
+   "category": "math",
+   "title": "How a neural network learns",
+   "brief": "Make a 45-60 second English explainer video about: How a neural network learns."
+  },
+  {
+   "id": "m05",
+   "lang": "en",
+   "category": "math",
+   "title": "The geometry of Bayes' theorem",
+   "brief": "Make a 45-60 second English explainer video about: The geometry of Bayes' theorem."
+  },
+  {
+   "id": "m06",
+   "lang": "en",
+   "category": "math",
+   "title": "SIR epidemic simulations",
+   "brief": "Make a 45-60 second English explainer video about: SIR epidemic simulations."
+  },
+  {
+   "id": "m07",
+   "lang": "en",
+   "category": "math",
+   "title": "Refraction and Snell's law",
+   "brief": "Make a 45-60 second English explainer video about: Refraction and Snell's law."
+  },
+  {
+   "id": "m08",
+   "lang": "en",
+   "category": "math",
+   "title": "Ordinary differential equations",
+   "brief": "Make a 45-60 second English explainer video about: Ordinary differential equations."
+  },
+  {
+   "id": "m09",
+   "lang": "en",
+   "category": "math",
+   "title": "The essence of calculus",
+   "brief": "Make a 45-60 second English explainer video about: The essence of calculus."
+  },
+  {
+   "id": "m10",
+   "lang": "en",
+   "category": "math",
+   "title": "Hamming error-correcting codes",
+   "brief": "Make a 45-60 second English explainer video about: Hamming error-correcting codes."
+  },
+  {
+   "id": "m11",
+   "lang": "en",
+   "category": "math",
+   "title": "Euler's formula and the complex exponential (e^{i pi} = -1)",
+   "brief": "Make a 45-60 second English explainer video about: Euler's formula and the complex exponential (e^{i pi} = -1)."
+  },
+  {
+   "id": "m12",
+   "lang": "en",
+   "category": "math",
+   "title": "The brachistochrone problem",
+   "brief": "Make a 45-60 second English explainer video about: The brachistochrone problem."
+  },
+  {
+   "id": "m13",
+   "lang": "en",
+   "category": "math",
+   "title": "Dandelin spheres and conic sections",
+   "brief": "Make a 45-60 second English explainer video about: Dandelin spheres and conic sections."
+  },
+  {
+   "id": "m14",
+   "lang": "en",
+   "category": "math",
+   "title": "Limits and L'Hopital's rule",
+   "brief": "Make a 45-60 second English explainer video about: Limits and L'Hopital's rule."
+  },
+  {
+   "id": "m15",
+   "lang": "en",
+   "category": "math",
+   "title": "Proof of Snell's law from Fermat's principle",
+   "brief": "Make a 45-60 second English explainer video about: Proof of Snell's law from Fermat's principle."
+  },
+  {
+   "id": "m16",
+   "lang": "en",
+   "category": "math",
+   "title": "Planar graph duality and Euler's formula",
+   "brief": "Make a 45-60 second English explainer video about: Planar graph duality and Euler's formula."
+  },
+  {
+   "id": "m17",
+   "lang": "en",
+   "category": "math",
+   "title": "Fractal dimension",
+   "brief": "Make a 45-60 second English explainer video about: Fractal dimension."
+  },
+  {
+   "id": "m18",
+   "lang": "en",
+   "category": "math",
+   "title": "Eigenvectors and eigenvalues",
+   "brief": "Make a 45-60 second English explainer video about: Eigenvectors and eigenvalues."
+  },
+  {
+   "id": "m19",
+   "lang": "en",
+   "category": "math",
+   "title": "Dot products and duality",
+   "brief": "Make a 45-60 second English explainer video about: Dot products and duality."
+  },
+  {
+   "id": "m20",
+   "lang": "en",
+   "category": "math",
+   "title": "Newton's method and root-finding fractals",
+   "brief": "Make a 45-60 second English explainer video about: Newton's method and root-finding fractals."
+  },
+  {
+   "id": "m21",
+   "lang": "en",
+   "category": "math",
+   "title": "The central limit theorem",
+   "brief": "Make a 45-60 second English explainer video about: The central limit theorem."
+  },
+  {
+   "id": "m22",
+   "lang": "en",
+   "category": "math",
+   "title": "Binomial distributions",
+   "brief": "Make a 45-60 second English explainer video about: Binomial distributions."
+  },
+  {
+   "id": "m23",
+   "lang": "en",
+   "category": "math",
+   "title": "Probability density functions",
+   "brief": "Make a 45-60 second English explainer video about: Probability density functions."
+  },
+  {
+   "id": "m24",
+   "lang": "en",
+   "category": "math",
+   "title": "Exponential and logistic growth",
+   "brief": "Make a 45-60 second English explainer video about: Exponential and logistic growth."
+  },
+  {
+   "id": "m25",
+   "lang": "en",
+   "category": "math",
+   "title": "Attention in transformers",
+   "brief": "Make a 45-60 second English explainer video about: Attention in transformers."
+  },
+  {
+   "id": "m26",
+   "lang": "en",
+   "category": "math",
+   "title": "Backpropagation calculus",
+   "brief": "Make a 45-60 second English explainer video about: Backpropagation calculus."
+  },
+  {
+   "id": "m27",
+   "lang": "en",
+   "category": "math",
+   "title": "Divergence and curl",
+   "brief": "Make a 45-60 second English explainer video about: Divergence and curl."
+  },
+  {
+   "id": "m28",
+   "lang": "en",
+   "category": "math",
+   "title": "Taylor polynomials and series",
+   "brief": "Make a 45-60 second English explainer video about: Taylor polynomials and series."
+  },
+  {
+   "id": "m29",
+   "lang": "en",
+   "category": "math",
+   "title": "The Riemann zeta function",
+   "brief": "Make a 45-60 second English explainer video about: The Riemann zeta function."
+  },
+  {
+   "id": "m30",
+   "lang": "en",
+   "category": "math",
+   "title": "The Basel problem (sum of 1/n^2)",
+   "brief": "Make a 45-60 second English explainer video about: The Basel problem (sum of 1/n^2)."
+  },
+  {
+   "id": "m31",
+   "lang": "en",
+   "category": "math",
+   "title": "Intuition for e^{i pi}",
+   "brief": "Make a 45-60 second English explainer video about: Intuition for e^{i pi}."
+  },
+  {
+   "id": "m32",
+   "lang": "en",
+   "category": "math",
+   "title": "Partial differential equations",
+   "brief": "Make a 45-60 second English explainer video about: Partial differential equations."
+  },
+  {
+   "id": "m33",
+   "lang": "en",
+   "category": "math",
+   "title": "Boundary conditions and Fourier series",
+   "brief": "Make a 45-60 second English explainer video about: Boundary conditions and Fourier series."
+  },
+  {
+   "id": "m34",
+   "lang": "en",
+   "category": "math",
+   "title": "Matrix exponentials",
+   "brief": "Make a 45-60 second English explainer video about: Matrix exponentials."
+  },
+  {
+   "id": "m35",
+   "lang": "en",
+   "category": "math",
+   "title": "Principles of cryptography",
+   "brief": "Make a 45-60 second English explainer video about: Principles of cryptography."
+  },
+  {
+   "id": "m36",
+   "lang": "en",
+   "category": "math",
+   "title": "Qubits and Grover's algorithm",
+   "brief": "Make a 45-60 second English explainer video about: Qubits and Grover's algorithm."
+  },
+  {
+   "id": "m37",
+   "lang": "en",
+   "category": "math",
+   "title": "Ternary counting and constraints",
+   "brief": "Make a 45-60 second English explainer video about: Ternary counting and constraints."
+  },
+  {
+   "id": "m38",
+   "lang": "en",
+   "category": "math",
+   "title": "High-dimensional spheres",
+   "brief": "Make a 45-60 second English explainer video about: High-dimensional spheres."
+  },
+  {
+   "id": "m39",
+   "lang": "en",
+   "category": "math",
+   "title": "Geometry puzzles and invariants",
+   "brief": "Make a 45-60 second English explainer video about: Geometry puzzles and invariants."
+  },
+  {
+   "id": "m40",
+   "lang": "en",
+   "category": "math",
+   "title": "Cross products in 2D and 3D",
+   "brief": "Make a 45-60 second English explainer video about: Cross products in 2D and 3D."
+  }
+ ]
+}

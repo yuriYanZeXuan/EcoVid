@@ -1,0 +1,18 @@
+{
+  "defaultThinkingLevel": "medium",
+  "cacheWarming": "off",
+  "compaction": {
+    "enabled": false
+  },
+  "quietStartup": true,
+  "enableInstallTelemetry": false,
+  "enableSkillCommands": false,
+  "retry": {
+    "enabled": true,
+    "maxRetries": 3,
+    "baseDelayMs": 3000
+  },
+  "images": {
+    "autoResize": true
+  }
+}

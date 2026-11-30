@@ -1,0 +1,75 @@
+# ---- secrets and machine-local settings ----
+.env
+.env.local
+*.key
+*.pem
+ecovid/agent-home/*
+!ecovid/agent-home/models.json
+!ecovid/agent-home/settings.json
+
+# ---- dependencies and toolchains ----
+node_modules
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- generated cases, runs and results ----
+cases/
+results/
+runs/
+out/
+logs/
+.sessions/
+.cache/
+.worktrees/
+eval/**/outputs/
+*.log
+*.pid
+
+# ---- media and large binaries ----
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.gif
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.png
+!assets/*.png
+*.jpg
+!assets/*.jpg
+*.jpeg
+*.webp
+*.pdf
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.npz
+*.npy
+*.pt
+*.safetensors
+
+# ---- LaTeX build products ----
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+
+# ---- editors and OS ----
+.DS_Store
+.idea/
+.vscode/
+*.swp

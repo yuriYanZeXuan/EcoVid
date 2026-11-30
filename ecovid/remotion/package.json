@@ -1,0 +1,20 @@
+{
+  "name": "ecovid-remotion",
+  "private": true,
+  "type": "module",
+  "description": "Shared Remotion toolchain for EcoVid cases (bundler, renderer, probe and render scripts)",
+  "dependencies": {
+    "@remotion/bundler": "4.0.542",
+    "@remotion/cli": "4.0.542",
+    "@remotion/renderer": "4.0.542",
+    "katex": "^0.16.22",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.542"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.7",
+    "@types/react": "^19.3.0",
+    "typescript": "~5.9.3"
+  }
+}

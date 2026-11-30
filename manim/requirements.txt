@@ -1,0 +1,2 @@
+# Manim carrier (needs cairo, pango, ffmpeg and a LaTeX installation with dvisvgm)
+manim>=0.19

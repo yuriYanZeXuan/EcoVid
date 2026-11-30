@@ -1,0 +1,9 @@
+{
+  "name": "ecovid-case",
+  "private": true,
+  "description": "One EcoVid case: script.md + src/Direct.tsx rendered by the harness. node_modules links to ecovid/remotion/node_modules.",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "studio": "remotion studio src/index.ts"
+  }
+}

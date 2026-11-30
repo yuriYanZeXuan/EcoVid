@@ -1,0 +1,714 @@
+{
+ "name": "Bench60",
+ "description": "60 bilingual instructional topics (odd ids English, even ids Simplified Chinese) across six domains. Each system receives only the topic brief (the `brief` field, in the run language) as its request for a self-contained narrated explainer.",
+ "categories": {
+  "science_computing": "Science & Computing",
+  "everyday_life": "Everyday Life",
+  "astronomy": "Astronomy",
+  "geography": "Geography",
+  "health": "Health & Physiology",
+  "sports": "Sports Rules"
+ },
+ "topics": [
+  {
+   "id": "b01",
+   "lang": "en",
+   "category": "science_computing",
+   "title": "The quadratic formula",
+   "tags": [
+    "D1",
+    "D3",
+    "D4"
+   ],
+   "brief": "Make a 45-60 second English explainer that takes apart the quadratic formula x = (−b ± √(b² − 4ac)) / 2a. The narration points in quick succession at a, b, c, the discriminant b² − 4ac, the ± sign and the denominator 2a, highlighting each one as it is named. Finish by plugging in x² − 5x + 6 = 0: replace a, b, c with numbers and compute x = 2 and x = 3."
+  },
+  {
+   "id": "b02",
+   "lang": "zh",
+   "category": "science_computing",
+   "title": "配平化学方程式",
+   "title_en": "Balancing a chemical equation",
+   "tags": [
+    "D1",
+    "D2",
+    "D4"
+   ],
+   "brief": "做一个 45–60 秒的中文讲解视频，配平化学方程式 H₂ + O₂ → H₂O。旁白依次指向每个化学式的下标和系数；右边有一张原子计数表（H、O 两行，左右两列），每改一次系数就更新表里的数字，并在表下方追加一行说明这一步做了什么，直到得到 2H₂ + O₂ → 2H₂O。"
+  },
+  {
+   "id": "b03",
+   "lang": "en",
+   "category": "science_computing",
+   "title": "Reading a bar chart",
+   "tags": [
+    "D1",
+    "D4"
+   ],
+   "brief": "Make a 40-55 second English explainer that reads a bar chart of a company's monthly sales in the first half of 2024 (Jan 12, Feb 18, Mar 9, Apr 21, May 15, Jun 24, in thousands of dollars). The narration points in quick succession at the highest month, the lowest month, then compares March with April and May with June, each time labelling the difference above the bars."
+  },
+  {
+   "id": "b04",
+   "lang": "zh",
+   "category": "science_computing",
+   "title": "神经元的结构",
+   "title_en": "Parts of a neuron",
+   "tags": [
+    "D1",
+    "D3",
+    "D4"
+   ],
+   "brief": "做一个 45–60 秒的中文讲解视频，介绍神经元的结构：画出带标签的树突、细胞体、轴突丘、轴突、髓鞘、郎飞结和轴突末梢。一个电信号脉冲从树突一路传到末梢，旁白在脉冲经过每个部位时指出它的名字和作用。"
+  },
+  {
+   "id": "b05",
+   "lang": "en",
+   "category": "science_computing",
+   "title": "Adding fractions",
+   "tags": [
+    "D1",
+    "D4"
+   ],
+   "brief": "Make a 40-55 second English explainer that computes 1/3 + 1/4. The narration points in turn at both numerators and both denominators and explains why they cannot simply be added. Both fractions are then rewritten at the same time as 4/12 and 3/12 (numerators and denominators change together) and added to get 7/12. Two fraction bars divided into cells change alongside the formula."
+  },
+  {
+   "id": "b06",
+   "lang": "zh",
+   "category": "science_computing",
+   "title": "串联电路与欧姆定律",
+   "title_en": "Ohm's law in a series circuit",
+   "tags": [
+    "D1",
+    "D2",
+    "D4"
+   ],
+   "brief": "做一个 45–60 秒的中文讲解视频，讲串联电路中的欧姆定律：一节 12V 电池、电阻 R1 = 2Ω、R2 = 4Ω、一个电流表和两个电压表。旁白依次快速指向每个元件并读出数值；右侧逐行写出计算 R = R1 + R2 = 6Ω、I = 12/6 = 2A、U1 = 4V、U2 = 8V，每加一行，上面的内容整体上移。"
+  },
+  {
+   "id": "b07",
+   "lang": "en",
+   "category": "science_computing",
+   "title": "Python list slicing",
+   "tags": [
+    "D1",
+    "D4"
+   ],
+   "brief": "Make a 45-60 second English explainer of Python list slicing. The list a = [10, 20, 30, 40, 50, 60] is a row of cells with positive indices above and negative indices below. Show a[1:4], a[::2], a[-2:] and a[::-1] in turn: each index the narration names is highlighted, and the selected elements are copied together into a result row below."
+  },
+  {
+   "id": "b08",
+   "lang": "zh",
+   "category": "science_computing",
+   "title": "竖式长除法",
+   "title_en": "Long division",
+   "tags": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "brief": "做一个 50–70 秒的中文讲解视频，用竖式演示 157 ÷ 6 的长除法：每一步写商的一位、写乘积、相减、把下一位数字落下来，竖式一行行往下长，最后得到商 26 余 1，并用 6 × 26 + 1 = 157 验算。"
+  },
+  {
+   "id": "b09",
+   "lang": "en",
+   "category": "science_computing",
+   "title": "Solving a linear system by elimination",
+   "tags": [
+    "D2",
+    "D3"
+   ],
+   "brief": "Make a 50-70 second English explainer solving the system 2x + 3y = 12, x − y = 1 by elimination: multiply the second equation by 3, add the equations to eliminate y, get x = 3, then substitute back to get y = 2. Each step is a new line that pushes the earlier lines up, and eliminated terms are struck through."
+  },
+  {
+   "id": "b10",
+   "lang": "zh",
+   "category": "science_computing",
+   "title": "广度优先搜索",
+   "title_en": "Breadth-first search",
+   "tags": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "brief": "做一个 50–70 秒的中文讲解视频，在一个 7 个节点（S、A、B、C、D、E、F）的无权图上演示广度优先搜索。右边有一个横向的队列：每次从队头取出一个节点（其余节点整体左移），再把它的未访问邻居依次加到队尾；图上已访问的节点变色，并标出它到 S 的层数。"
+  },
+  {
+   "id": "b11",
+   "lang": "en",
+   "category": "science_computing",
+   "title": "The Euclidean algorithm",
+   "tags": [
+    "D1",
+    "D2"
+   ],
+   "brief": "Make a 45-60 second English explainer of the Euclidean algorithm for gcd(252, 105). A table records a, b and a mod b, with one row appended per step (252, 105, 42 → 105, 42, 21 → 42, 21, 0). Highlight the answer 21 at the end, and use two line segments to show why the remainder is also divisible by any common divisor."
+  },
+  {
+   "id": "b12",
+   "lang": "zh",
+   "category": "science_computing",
+   "title": "乘积法则求导",
+   "title_en": "The product rule",
+   "tags": [
+    "D3"
+   ],
+   "brief": "做一个 45–60 秒的中文讲解视频，用乘积法则求 (x² · sin x)′。先标出 u = x² 和 v = sin x，再写出 u′ = 2x、v′ = cos x，然后把它们移动到 u′v + uv′ 的对应位置，组合成 2x·sin x + x²·cos x。各项在推导中移动到新位置，而不是消失后重新出现。"
+  },
+  {
+   "id": "b13",
+   "lang": "en",
+   "category": "science_computing",
+   "title": "Evaluating postfix with a stack",
+   "tags": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "brief": "Make a 45-60 second English explainer that evaluates the postfix expression 3 4 + 2 × 7 − with a stack. The input tokens sit in a row and move in one at a time: numbers are pushed, and an operator pops two numbers and pushes the result. The stack is a vertical pile and every push and pop is visible as motion; at the end only 7 remains."
+  },
+  {
+   "id": "b14",
+   "lang": "zh",
+   "category": "science_computing",
+   "title": "城市人口排名变化",
+   "title_en": "City population rankings over time",
+   "tags": [
+    "D1",
+    "D3"
+   ],
+   "brief": "做一个 50–70 秒的中文讲解视频，展示 2020–2024 年五座城市（甲、乙、丙、丁、戊）的人口变化。横向条形图按人口从大到小排列，每过一年数字更新、条形变长或变短，名次变化的城市要移动到新位置（至少发生三次名次交换），旁白说明每年谁超过了谁。"
+  },
+  {
+   "id": "b15",
+   "lang": "en",
+   "category": "science_computing",
+   "title": "Insertion sort",
+   "tags": [
+    "D1",
+    "D3"
+   ],
+   "brief": "Make a 50-70 second English explainer of insertion sort on seven number cards [5, 2, 9, 1, 6, 3, 8]. Each pass lifts one card, the larger cards slide right one slot each to open a gap, and the card drops in; the sorted prefix has a tinted background. Every card moves continuously rather than jumping to its new slot."
+  },
+  {
+   "id": "b16",
+   "lang": "zh",
+   "category": "science_computing",
+   "title": "矩阵转置",
+   "title_en": "Matrix transpose",
+   "tags": [
+    "D1"
+   ],
+   "brief": "做一个 40–55 秒的中文讲解视频，讲矩阵转置：一个 3 × 4 的矩阵（元素 1 到 12）变成 4 × 3。先高亮第一行和第一列的对应关系，然后所有元素同时沿各自的路径移动到转置后的位置，主对角线上的元素保持不动。最后对比转置前后的行数和列数。"
+  },
+  {
+   "id": "b17",
+   "lang": "en",
+   "category": "science_computing",
+   "title": "Array rotation by three reversals",
+   "tags": [
+    "D1"
+   ],
+   "brief": "Make a 50-70 second English explainer of rotating the array [1, 2, 3, 4, 5, 6, 7] left by 2 with three reversals: reverse the first 2 elements, then the last 5, then the whole array, giving [3, 4, 5, 6, 7, 1, 2]. During each reversal all elements of that segment swap places at once, and the narration explains why three reversals equal one rotation."
+  },
+  {
+   "id": "b18",
+   "lang": "zh",
+   "category": "science_computing",
+   "title": "网购流程图",
+   "title_en": "An online shopping flowchart",
+   "tags": [
+    "D1",
+    "D2"
+   ],
+   "brief": "做一个 45–60 秒的中文讲解视频，讲一个网上购物的流程图：「浏览商品 → 下单 → 支付 → 发货 → 签收」。讲到「支付」时，它展开成 4 个子步骤（选择支付方式、输入密码、银行验证、返回结果），下面的「发货」「签收」整体下移让出空间；讲完后再收起，下面的方框回到原位。"
+  },
+  {
+   "id": "b19",
+   "lang": "en",
+   "category": "science_computing",
+   "title": "Tower of Hanoi",
+   "tags": [
+    "D3"
+   ],
+   "brief": "Make a 50-70 second English explainer of the Tower of Hanoi with three disks, showing all seven moves. In each move the disk lifts, slides sideways and drops, never passing through another disk or peg. The top of the screen shows the move number and which peg it goes from and to, and the narration explains why at least 2³ − 1 = 7 moves are needed."
+  },
+  {
+   "id": "b20",
+   "lang": "zh",
+   "category": "science_computing",
+   "title": "用座位表讲置换",
+   "title_en": "Permutations with a seating chart",
+   "tags": [
+    "D1"
+   ],
+   "brief": "做一个 45–60 秒的中文讲解视频，用座位表讲置换：8 名同学（编号 1–8）坐成 2 排 4 列。按规则「每人向右移一个座位，最右边的人回到同一排最左边」连续换三轮，每一轮所有人同时移动。最后问：换多少轮后所有人回到原位？答案是 4 轮。"
+  },
+  {
+   "id": "b21",
+   "lang": "en",
+   "category": "everyday_life",
+   "title": "How a refrigerator keeps food cold",
+   "tags": [
+    "D1",
+    "D3"
+   ],
+   "brief": "Make a 45-60 second English explainer of a refrigerator's cooling cycle: draw the compressor, condenser, expansion valve and evaporator; the refrigerant flows through them in turn, and each part is labelled with the refrigerant's state (high-pressure gas, high-pressure liquid, low-pressure liquid, low-pressure gas) and a rough temperature, showing that heat is carried from inside the fridge to the outside."
+  },
+  {
+   "id": "b22",
+   "lang": "zh",
+   "category": "everyday_life",
+   "title": "单利和复利差多少",
+   "title_en": "Simple versus compound interest",
+   "tags": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "brief": "做一个 50–70 秒的中文讲解视频，对比单利和复利：本金 1 万元，年利率 5%，存 10 年。左边一张表逐年追加一行，同时列出单利和复利的余额；右边两条增长曲线同步变长。最后对比第 10 年：单利 15000 元，复利约 16289 元。"
+  },
+  {
+   "id": "b23",
+   "lang": "en",
+   "category": "everyday_life",
+   "title": "Reading a nutrition label",
+   "tags": [
+    "D1",
+    "D4"
+   ],
+   "brief": "Make a 40-55 second English explainer that reads the Nutrition Facts label on a bag of chips: calories, total fat, sodium, total carbohydrate and protein, each with an amount per serving and a % Daily Value. The narration points quickly at each row in turn, then highlights the sodium %DV and explains how much of a day's limit the whole bag uses."
+  },
+  {
+   "id": "b24",
+   "lang": "zh",
+   "category": "everyday_life",
+   "title": "高压锅为什么煮得快",
+   "title_en": "Why a pressure cooker cooks faster",
+   "tags": [
+    "D1",
+    "D3"
+   ],
+   "brief": "做一个 45–60 秒的中文讲解视频：先画一锅普通的水在 100°C 沸腾，再画密封的高压锅，锅内气压升到约 2 个大气压，沸点升到约 120°C。旁边一张表列出气压与沸点的对应（1、1.5、2 个大气压），并画出沸点随气压上升的曲线，说明温度更高所以熟得更快。"
+  },
+  {
+   "id": "b25",
+   "lang": "en",
+   "category": "everyday_life",
+   "title": "Sorting household waste",
+   "tags": [
+    "D1",
+    "D3"
+   ],
+   "brief": "Make a 45-60 second English explainer on sorting household waste: four bins along the bottom (recyclables, hazardous waste, food waste, residual waste) and twelve items appearing one by one above them (plastic bottle, used battery, fruit peel, old newspaper, expired medicine, leftover rice, used tissue, soda can, fluorescent tube, vegetable scraps, cigarette butt, glass bottle). Each item moves into its bin and the count under that bin updates."
+  },
+  {
+   "id": "b26",
+   "lang": "zh",
+   "category": "everyday_life",
+   "title": "快递是怎么送到你家的",
+   "title_en": "How a parcel gets to your door",
+   "tags": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "brief": "做一个 45–60 秒的中文讲解视频，跟踪一个快递包裹：在一张简化地图上依次经过商家仓库、始发分拣中心、干线运输、目的地分拣中心、快递网点、派送到家六站，包裹图标沿路线移动；右侧是物流跟踪列表，每到一站就在顶部插入一条新记录，旧记录整体下移。"
+  },
+  {
+   "id": "b27",
+   "lang": "en",
+   "category": "everyday_life",
+   "title": "How a microwave oven heats food",
+   "tags": [
+    "D1",
+    "D3"
+   ],
+   "brief": "Make a 45-60 second English explainer: a cutaway of a microwave oven labelled magnetron, waveguide, cooking chamber and turntable. The magnetron emits 2.45 GHz microwaves, and water molecules in the food flip back and forth with the field and heat up by friction. End with why metal containers must stay out (they reflect microwaves and can spark)."
+  },
+  {
+   "id": "b28",
+   "lang": "zh",
+   "category": "everyday_life",
+   "title": "地铁怎么换乘最省事",
+   "title_en": "Planning a subway trip with the fewest transfers",
+   "tags": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "brief": "做一个 50–70 秒的中文讲解视频：一张有 4 条线路、12 个站的简化地铁图（每条线用不同颜色，站名都标出来），从「东湖」到「西站」找换乘最少的路线。先比较两条候选路线，再把选中的路线逐段高亮；右侧逐条追加乘车步骤（乘 2 号线到「中心广场」，换乘 4 号线……），最后标出换乘 1 次、共 7 站。"
+  },
+  {
+   "id": "b29",
+   "lang": "en",
+   "category": "astronomy",
+   "title": "Why we have seasons",
+   "tags": [
+    "D1",
+    "D3"
+   ],
+   "brief": "Make a 45-60 second English explainer: Earth's orbit around the Sun with four positions marked (March equinox, June solstice, September equinox, December solstice), and Earth's axis always tilted 23.5° toward the same direction. As Earth reaches each position, label the latitude where the Sun is overhead, and a side table fills in London's approximate day length (about 16.5 hours in June, about 8 hours in December)."
+  },
+  {
+   "id": "b30",
+   "lang": "zh",
+   "category": "astronomy",
+   "title": "月相变化",
+   "title_en": "The phases of the Moon",
+   "tags": [
+    "D1",
+    "D3",
+    "D4"
+   ],
+   "brief": "做一个 45–60 秒的中文讲解视频：中间是地球，月球绕地球转一圈，轨道上 8 个位置依次标出新月、蛾眉月、上弦月、盈凸月、满月、亏凸月、下弦月、残月，太阳光从左边照来；每个位置旁边画出从地球上看到的月亮样子，旁白依次快速指向每个月相。"
+  },
+  {
+   "id": "b31",
+   "lang": "en",
+   "category": "astronomy",
+   "title": "Solar and lunar eclipses",
+   "tags": [
+    "D1",
+    "D2"
+   ],
+   "brief": "Make a 45-60 second English explainer: first a solar eclipse with the Sun, Moon and Earth in a line and the Moon in the middle, labelling where the Moon's umbra and penumbra fall on Earth; then move the Moon to the far side of Earth for a lunar eclipse, labelling Earth's umbra and penumbra, and show the two arrangements stacked for comparison. End with why eclipses do not happen every month (the Moon's orbit is tilted about 5°)."
+  },
+  {
+   "id": "b32",
+   "lang": "zh",
+   "category": "astronomy",
+   "title": "太阳系八大行星",
+   "title_en": "The eight planets",
+   "tags": [
+    "D1",
+    "D3"
+   ],
+   "brief": "做一个 50–70 秒的中文讲解视频：八大行星按离太阳的距离排成一行，每颗下面标出距离（天文单位：0.39、0.72、1、1.52、5.2、9.5、19.2、30.1）和公转周期；然后所有行星重新按直径从大到小排列（木星、土星、天王星、海王星、地球、金星、火星、水星），标签跟着行星一起移动。"
+  },
+  {
+   "id": "b33",
+   "lang": "en",
+   "category": "astronomy",
+   "title": "How far is a light-year",
+   "tags": [
+    "D2",
+    "D3"
+   ],
+   "brief": "Make a 45-60 second English explainer: start from the speed of light, about 300,000 km per second, and derive line by line how far light travels in 1 second, 1 minute, 1 hour and 1 year (one light-year is about 9.46 trillion km), each new line pushing the earlier ones up. Then mark the Moon (about 1.3 light-seconds), the Sun (about 8.3 light-minutes) and Proxima Centauri (about 4.2 light-years) on a logarithmic ruler."
+  },
+  {
+   "id": "b34",
+   "lang": "zh",
+   "category": "astronomy",
+   "title": "恒星的一生",
+   "title_en": "The life cycle of a star",
+   "tags": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "brief": "做一个 50–70 秒的中文讲解视频，用流程图讲恒星的一生：星云 → 主序星，然后分成两条路：像太阳这样的恒星 → 红巨星 → 行星状星云 → 白矮星；大质量恒星 → 红超巨星 → 超新星 → 中子星或黑洞。讲到哪个阶段就展开哪个方框，并在方框里写一句说明，后面的方框随之让位。"
+  },
+  {
+   "id": "b35",
+   "lang": "en",
+   "category": "astronomy",
+   "title": "What causes tides",
+   "tags": [
+    "D3"
+   ],
+   "brief": "Make a 45-60 second English explainer: Earth and the Moon, with Earth's oceans stretched into an oval that bulges both toward and away from the Moon. As Earth spins once, mark a seaside lighthouse at four moments to show why there are about two high tides and two low tides a day."
+  },
+  {
+   "id": "b36",
+   "lang": "zh",
+   "category": "astronomy",
+   "title": "为什么总看到月球同一面",
+   "title_en": "Why we always see the same side of the Moon",
+   "tags": [
+    "D3"
+   ],
+   "brief": "做一个 40–55 秒的中文讲解视频：月球表面画一个标记点。先演示「月球不自转」时，绕地球一圈标记点会转到背面；再演示真实情况：月球自转一周的时间等于绕地球一周的时间（约 27.3 天），标记点始终朝向地球。最后用一句话解释潮汐锁定。"
+  },
+  {
+   "id": "b37",
+   "lang": "en",
+   "category": "geography",
+   "title": "Time zones",
+   "tags": [
+    "D1",
+    "D4"
+   ],
+   "brief": "Make a 45-60 second English explainer: a world map with time-zone bands, and it is 12:00 noon in Beijing (ignoring daylight saving). The narration points quickly at London, New York, Tokyo and Sydney, and each city shows its local time (4:00, 23:00 the previous day, 13:00, 14:00). End by marking the International Date Line and explaining why New York is still on the previous day."
+  },
+  {
+   "id": "b38",
+   "lang": "zh",
+   "category": "geography",
+   "title": "季风是怎么形成的",
+   "title_en": "How monsoons form",
+   "tags": [
+    "D1",
+    "D2"
+   ],
+   "brief": "做一个 45–60 秒的中文讲解视频：画出大陆和海洋。夏季陆地升温快，陆地上标「低压」、海洋上标「高压」，风从海洋吹向陆地并带来降雨；冬季反过来，标签和风向箭头整体换位，风从陆地吹向海洋。最后在东亚地图上标出夏季风和冬季风的方向。"
+  },
+  {
+   "id": "b39",
+   "lang": "en",
+   "category": "geography",
+   "title": "Plate tectonics and earthquakes",
+   "tags": [
+    "D1",
+    "D3"
+   ],
+   "brief": "Make a 50-70 second English explainer: a world map labelling six major plates (Eurasian, African, American, Pacific, Indo-Australian, Antarctic). Then zoom in on three kinds of plate boundary in turn: collision (the Himalayas), rifting (the East African Rift) and sliding (the San Andreas Fault), each with an arrow diagram, and end by marking the Pacific Ring of Fire."
+  },
+  {
+   "id": "b40",
+   "lang": "zh",
+   "category": "geography",
+   "title": "水循环",
+   "title_en": "The water cycle",
+   "tags": [
+    "D1",
+    "D3",
+    "D4"
+   ],
+   "brief": "做一个 45–60 秒的中文讲解视频：一张包含海洋、陆地、山和云的示意图，水循环的六个环节（蒸发、蒸腾、凝结、降水、地表径流、下渗）用带标签的箭头表示。旁白依次快速讲到每个环节时高亮对应箭头，最后所有箭头连成一个完整的循环。"
+  },
+  {
+   "id": "b41",
+   "lang": "en",
+   "category": "geography",
+   "title": "Reading a contour map",
+   "tags": [
+    "D1",
+    "D3"
+   ],
+   "brief": "Make a 50-70 second English explainer: a contour map of a hill with lines every 100 m from 100 m to 500 m, each labelled. Point out the summit, a steep slope (lines close together), a gentle slope (lines far apart), a valley (lines bending uphill) and a ridge (lines bending downhill) in turn, while a cross-section along a straight line is drawn below with each point matching the map."
+  },
+  {
+   "id": "b42",
+   "lang": "zh",
+   "category": "geography",
+   "title": "河口三角洲是怎么形成的",
+   "title_en": "How a river delta forms",
+   "tags": [
+    "D3"
+   ],
+   "brief": "做一个 45–60 秒的中文讲解视频：一条河流入大海，河口处水流变慢，泥沙沉积。分三个阶段演示三角洲逐渐长大、河道分叉成多条支流，每个阶段在旁边标出年代和一句说明；最后对比长江三角洲的卫星示意图。"
+  },
+  {
+   "id": "b43",
+   "lang": "en",
+   "category": "geography",
+   "title": "The Hu Line",
+   "tags": [
+    "D1",
+    "D4"
+   ],
+   "brief": "Make a 45-60 second English explainer: on a map of China, draw the Hu Line from Heihe in Heilongjiang to Tengchong in Yunnan. The narration points in turn at the southeast and northwest sides while two pairs of bars compare them: the southeast has about 43% of the land and about 94% of the people; the northwest about 57% of the land and about 6% of the people. End with climate and terrain as the main reasons."
+  },
+  {
+   "id": "b44",
+   "lang": "zh",
+   "category": "geography",
+   "title": "用经纬度定位",
+   "title_en": "Finding places with latitude and longitude",
+   "tags": [
+    "D1",
+    "D3",
+    "D4"
+   ],
+   "brief": "做一个 45–60 秒的中文讲解视频：地球的经纬网，标出赤道和本初子午线。依次定位北京（东经 116°、北纬 40°）、伦敦（0°、北纬 51°）、纽约（西经 74°、北纬 41°）、悉尼（东经 151°、南纬 34°）：每次先沿经线、再沿纬线移动光标，到达后在城市旁标出坐标。"
+  },
+  {
+   "id": "b45",
+   "lang": "en",
+   "category": "health",
+   "title": "How blood circulates",
+   "tags": [
+    "D1",
+    "D3",
+    "D4"
+   ],
+   "brief": "Make a 50-70 second English explainer: draw the heart's four chambers (right atrium, right ventricle, left atrium, left ventricle) and the main vessels. Trace the pulmonary circuit first: right ventricle → pulmonary artery → lungs → pulmonary veins → left atrium; then the systemic circuit: left ventricle → aorta → body → venae cavae → right atrium. Each part is highlighted as it is named, and the blood turns from dark to bright red in the lungs."
+  },
+  {
+   "id": "b46",
+   "lang": "zh",
+   "category": "health",
+   "title": "疫苗是怎么起作用的",
+   "title_en": "How vaccines work",
+   "tags": [
+    "D1",
+    "D3"
+   ],
+   "brief": "做一个 50–70 秒的中文讲解视频：疫苗里的抗原进入身体 → 抗原呈递细胞识别 → 辅助性 T 细胞被激活 → B 细胞产生抗体，同时留下记忆细胞。每一步用带标签的细胞图标表示。最后画两条抗体水平曲线对比第一次接触和第二次接触：第二次反应更快、更强。"
+  },
+  {
+   "id": "b47",
+   "lang": "en",
+   "category": "health",
+   "title": "Calculating BMI",
+   "tags": [
+    "D1",
+    "D4"
+   ],
+   "brief": "Make a 40-55 second English explainer: write BMI = weight (kg) ÷ height (m)², plug in 70 kg and 1.75 m, and compute about 22.9 step by step. Next to it is the WHO adult BMI table (underweight < 18.5, normal 18.5-24.9, overweight 25-29.9, obese ≥ 30); the narration points at each band in turn and finally highlights the normal band where the result falls."
+  },
+  {
+   "id": "b48",
+   "lang": "zh",
+   "category": "health",
+   "title": "睡眠周期",
+   "title_en": "Sleep cycles",
+   "tags": [
+    "D1",
+    "D3"
+   ],
+   "brief": "做一个 45–60 秒的中文讲解视频：画出一晚 8 小时的睡眠阶梯图，纵轴是清醒、REM、N1、N2、N3 五个层级，横轴是时间。一个周期约 90 分钟，依次画出 5 个周期，标出前半夜深睡（N3）多、后半夜 REM 多，每个周期上方标出编号。"
+  },
+  {
+   "id": "b49",
+   "lang": "en",
+   "category": "health",
+   "title": "The journey of food through the gut",
+   "tags": [
+    "D1",
+    "D3",
+    "D4"
+   ],
+   "brief": "Make a 50-70 second English explainer: draw the digestive tract (mouth, oesophagus, stomach, small intestine, large intestine) with a ball of food travelling through it. Each organ is highlighted when the food arrives, with its main job and rough transit time beside it (stomach about 2-4 hours, small intestine about 3-5 hours, large intestine more than a day), and the narration follows the food from organ to organ."
+  },
+  {
+   "id": "b50",
+   "lang": "zh",
+   "category": "health",
+   "title": "心肺复苏怎么做",
+   "title_en": "How to perform CPR",
+   "tags": [
+    "D2",
+    "D3"
+   ],
+   "brief": "做一个 50–70 秒的中文讲解视频，讲成人心肺复苏的步骤：确认环境安全并拍肩呼叫 → 拨打 120 → 胸外按压 30 次（深度 5–6 厘米、每分钟 100–120 次）→ 开放气道 → 人工呼吸 2 次 → 按 30:2 循环。左边是步骤列表，每讲一步追加一条；右边配人体示意图，标出按压位置（两乳头连线中点）。"
+  },
+  {
+   "id": "b51",
+   "lang": "en",
+   "category": "health",
+   "title": "How blood sugar is regulated",
+   "tags": [
+    "D1",
+    "D3"
+   ],
+   "brief": "Make a 45-60 second English explainer: a blood-sugar curve over a day. After a meal blood sugar rises → the pancreas releases insulin → liver and muscles take up glucose → blood sugar falls; when fasting it drops → the pancreas releases glucagon → the liver releases glucose → blood sugar rises. Draw a labelled feedback loop on each side of the curve and highlight each step as it is described."
+  },
+  {
+   "id": "b52",
+   "lang": "zh",
+   "category": "health",
+   "title": "近视是怎么回事",
+   "title_en": "What nearsightedness is",
+   "tags": [
+    "D1",
+    "D2"
+   ],
+   "brief": "做一个 45–60 秒的中文讲解视频：画出眼球剖面，标注角膜、晶状体、玻璃体、视网膜。三幅光路图上下排列：正常眼光线聚焦在视网膜上；近视眼聚焦在视网膜前方；戴上凹透镜后焦点移回视网膜。讲到第三幅时，凹透镜插入光路，后面的元素随之右移。"
+  },
+  {
+   "id": "b53",
+   "lang": "en",
+   "category": "sports",
+   "title": "How tennis is scored",
+   "tags": [
+    "D1",
+    "D3"
+   ],
+   "brief": "Make a 50-70 second English explainer of tennis scoring with a scoreboard: play out a game point by point (love → 15 → 30 → 40 → game), then show deuce at 40-40, advantage, and winning by two points. End with a set: first to 6 games with a two-game lead, and a tiebreak at 6-6. The scoreboard updates on every point."
+  },
+  {
+   "id": "b54",
+   "lang": "zh",
+   "category": "sports",
+   "title": "足球越位",
+   "title_en": "The offside rule in football",
+   "tags": [
+    "D1",
+    "D3",
+    "D4"
+   ],
+   "brief": "做一个 50–70 秒的中文讲解视频：俯视的半个足球场，标出进攻球员、传球队员、倒数第二名防守球员和球门线。依次演示三种情形：接球队员与倒数第二名防守球员平行（不越位）、在他身后（越位）、在本方半场接球（不越位）。每种情形在传球瞬间画一条越位线，并标出判罚结果。"
+  },
+  {
+   "id": "b55",
+   "lang": "en",
+   "category": "sports",
+   "title": "Basketball's 24-second and 3-second rules",
+   "tags": [
+    "D1",
+    "D3"
+   ],
+   "brief": "Make a 45-60 second English explainer: a top-down basketball court with the three-point line, free-throw line and restricted lane labelled. First the 24-second shot clock: it counts down from 24 and resets when a shot hits the rim; then the 3-second violation: an offensive player may not stay in the lane for more than 3 seconds, shown with a small timer following the player. After each rule a one-line summary is added at the side."
+  },
+  {
+   "id": "b56",
+   "lang": "zh",
+   "category": "sports",
+   "title": "世界杯小组赛积分",
+   "title_en": "World Cup group-stage standings",
+   "tags": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "brief": "做一个 50–70 秒的中文讲解视频：一个 4 队小组（A、B、C、D 队），共 6 场比赛。积分表列出场次、胜、平、负、进球、失球、净胜球、积分（胜 3 分、平 1 分、负 0 分）。每打完一场就更新表格并重新排名，名次变化的队伍整行移动到新位置；最后说明同分时先比净胜球。"
+  },
+  {
+   "id": "b57",
+   "lang": "en",
+   "category": "sports",
+   "title": "Marathon pacing",
+   "tags": [
+    "D1",
+    "D2"
+   ],
+   "brief": "Make a 45-60 second English explainer: a marathon is 42.195 km and the goal is to finish in 4 hours. First compute the average pace of about 5 minutes 41 seconds per km; then a split table grows row by row with target times at 5, 10, 15, 20 km, halfway, 30, 35, 40 km and the finish, and the narration points at the key checkpoints (halfway at about 2 hours)."
+  },
+  {
+   "id": "b58",
+   "lang": "zh",
+   "category": "sports",
+   "title": "乒乓球发球规则",
+   "title_en": "Table tennis serving rules",
+   "tags": [
+    "D1",
+    "D4"
+   ],
+   "brief": "做一个 40–55 秒的中文讲解视频：侧视和俯视两张图并排。侧视图演示合法发球：手掌摊平托球、垂直向上抛起至少 16 厘米、球下落时击球、球先在本方台面弹一次再过网；俯视图标出双打发球必须从本方右半区斜线发到对方右半区。旁白依次快速指向每个要点。"
+  },
+  {
+   "id": "b59",
+   "lang": "en",
+   "category": "sports",
+   "title": "Why 400 m start lines are staggered",
+   "tags": [
+    "D1",
+    "D3"
+   ],
+   "brief": "Make a 45-60 second English explainer: a top-down standard 400 m track with eight numbered lanes. Explain that outer lanes have larger bend radii: over a full lap each lane outward runs an extra 2π × lane width, about 7.7 m for a 1.22 m lane. Mark each lane's start line in turn, further forward for outer lanes, and end with all runners finishing at the same line."
+  },
+  {
+   "id": "b60",
+   "lang": "zh",
+   "category": "sports",
+   "title": "排球轮转",
+   "title_en": "Rotation in volleyball",
+   "tags": [
+    "D1",
+    "D3"
+   ],
+   "brief": "做一个 45–60 秒的中文讲解视频：半个排球场上 6 个位置按 1–6 号标出，6 名球员（甲到己）各站一个位置。讲规则：本队重新获得发球权时，所有人顺时针移动一个位置，2 号位的人转到 1 号位发球。连续演示三次轮转，每次所有人同时移动，名字跟着球员走。"
+  }
+ ]
+}

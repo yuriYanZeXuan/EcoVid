@@ -1,0 +1,8 @@
+{
+  "name": "ecovid-pi-runtime",
+  "private": true,
+  "description": "Pinned PiAgent coding-agent runtime used by ecovid.sh",
+  "dependencies": {
+    "@earendil-works/pi-coding-agent": "1.4.0"
+  }
+}
